@@ -1,130 +1,52 @@
-# Hospital-Management-System
-
-# Reg No:
-# Name:
-# Date:
-
-
+# Exp - 4 HOSPITAL MANAGEMENT SYSTEM
+# NAME: SACHIN J M
+# REG NO: 212225100041
 # AIM:
-To develop the Hospital Management System using Star UML.
+To develop the Hospital management System using Star UML tool.
 
-# Problem Statement:
-1.Hospital Management System is needed to streamline and automate various hospital operations that are currently handled manually or with fragmented software, leading to inefficiencies and errors.
+# SRS (Procedure):
+## STEP 1:
 
-2.Managing patient records, appointments, billing, and medical histories manually causes delays, data loss, and poor coordination among departments.
+Hospital Management System is required to replace manual processes of managing patient records, doctor details, appointments, and billing.
 
-3.Patients face difficulties in booking appointments, accessing their medical reports, and receiving timely notifications for tests or follow-ups.
+## STEP 2:
 
-4.Hospital staff and doctors require a centralized platform to manage patient information, schedule consultations, prescribe medications, and track treatments efficiently.
+Manual processes cause difficulties in maintaining patient records, scheduling appointments, managing doctors, and handling payments.
 
-5.The system should integrate pharmacy management, billing, staff management, and inventory control to improve overall hospital workflow and resource utilization.
+## STEP 3:
 
-6.It must ensure secure, role-based access for doctors, nurses, administrative staff, and patients, while maintaining data confidentiality and complying with healthcare regulations.
+Patients face challenges in booking appointments, consulting doctors, accessing medical records, and checking prescriptions.
 
-UML DIAGRAMS
+## STEP 4:
 
-# USE CASE DIAGRAM
+Hospital administrators need an automated system to manage patients, doctors, appointments, rooms, medical records, and billing.
 
-A use case diagram is a graphical depiction of a user's possible interactions with a system. The use cases are represented by either circles or ellipses. The actors are often shown as stick figures.
+## STEP 5:
 
-UML is the modeling toolkit that you can use to build your diagrams. Use cases are represented with a labeled oval shape.
+The system should support patient registration, appointment booking, doctor scheduling, prescription management, online payments, and report generation.
 
-Stick figures represent actors in the process, and the actor's participation in the system is modeled with a line between the actor and use case.
-# UML use case diagrams are ideal for:
+## STEP 6:
 
-Representing the goals of system-user interactions
+It must provide secure access for patients, doctors, administrators, and staff while protecting patient information and ensuring data security.
 
-Defining and organizing functional requirements in a system
+# UML DIAGRAM:
+# USECASE DIAGRAM:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6803d9d2-65aa-427f-9ea6-db072f95e23a" />
 
-Specifying the context and requirements of a system
+# CLASS DIAGRAM:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6d8c5e10-f78a-4058-bf2d-7dda0ea8fc32" />
 
-→ Modeling the basic flow of events in a sina use case.
+# SEQUENCE DIAGRAM:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6a0e36bd-971d-49ce-b59b-855056b97fd4" />
 
-
-
-
-
-
-
-# CLASS DIAGRAM
-
-The Unified Modeling Language (UML) can help you model systems in various ways. One of the more popular types in UML is the class diagram. Popular
-
-among software engineers to document software architecture, class diagrams are a type of structure diagram because they describe what must be present in the system being modeled. No matter your level of familiarity with UML or class diagrams, our UML software is designed to be simple and easy to use.
-
-Class diagrams offer a number of bend is for any organization. Use UML class diagrams to:
-
-Better understand the general overview of the schematics of an application.
-
-Visually express any specific needs of a system and disseminate that information throughout the business.
-
-Create detailed charts that…
-
-
-
-# COMMUNICTION DIAGRAM:
-
-A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
-
-Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
-
-
-
-
-# PACKAGE DIAGRAM:
-
-Package diagrams are structural diagrams used to show the organization and arrangement of various model elements in the form of packages. A package is a grouping of related UML elements, such as diagrams, documents, classes, or even other packages. Each element is nested within the package, which is depicted as a file folder within the diagram, then arranged hierarchically within the diagram. Package diagrams are most commonly used to provide a visual
-
-organization of the layered architecture within any UML classifier, such as a software system.
-
-A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
-
-
-
-
-
-
-
+# COMMUNICATION DIAGRAM:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/416219ac-60b3-44ae-b3f5-3bf30f1a1041" />
 
 # ACTIVITY DIAGRAM:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e31b9cf4-71a3-4b21-a191-c163a888733e" />
 
-The Unified Modeling Language includes several subsets of diagrams, including structure diagrams, interaction diagrants, and behavior diagrams. Activity diagrams, along with use case and state machine diagrams, are considered behavior diagrams because they describe what must happen in the system being modeled.
+# PACKAGE DIAGRAM:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5b195b17-2b51-49c3-80c1-19e96b757385" />
 
-Stakeholders have many issues to manage, so it's important to communicate with clarity and brevity. Activity diagrams help people on the business and development sides of an organization come together to understand the same process and behavior.
-
-Activity diagrams present a number of benefits to users. Consider creating an activity diagram to:
-
-Demonstrate the logic of an algorithm.
-
-Describe the steps performed in a UML use case.
-
-
-
-
-
-# SEQUENCE DIAGRAM
-
-A sequence diagram is a type of intera jon diagram because it describes how- and in what order a group of objects works together. These diagrams are used by software developers and business professionals to understand requirements for
-
-a new system or to document an existing process. Sequence diagrams are sometimes known as event diagrams or event scenarios.
-
-
-# BENEFITS OF SEQUENCE DIAGRAM
-
-Sequence diagrams can be useful references for businesses and other organizations. Try drawing a sequence diagram to:
-
-Represent the details of UML use cases.
-
-Model the logic of a sophisticated procedure, function, or operation. See how objects and components interact with each other to complete a process.
-
-Plan and understand the detailed functionality of an existing or future scenario.
-
-
-
-
-
-
-# RESULT
-
-Thus the project to develop Hospital Management system was developed using Star UML Software is done successfully.
-
+# RESULT:
+Thus the Hospital management system project was executed and the output was verified.
